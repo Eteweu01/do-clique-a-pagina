@@ -1,0 +1,46 @@
+# Publica o site na Cloudflare Pages a cada envio para a branch main.
+# Precisa de dois segredos no repositório (Settings → Secrets and variables → Actions):
+#   CLOUDFLARE_API_TOKEN  — chave da Cloudflare com permissão "Cloudflare Pages: Edit"
+#   CLOUDFLARE_ACCOUNT_ID — ID da conta da Cloudflare
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: production
+      url: https://do-clique-a-pagina.pages.dev
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: Montar a pasta de publicação
+        run: |
+          mkdir -p pages
+          cp src/index.js pages/_worker.js
+          cp src/slides.js src/qr.js src/tema.js pages/
+
+      - name: Publicar na Cloudflare Pages
+        run: npx wrangler pages deploy pages --project-name do-clique-a-pagina --branch main --commit-dirty=true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
