@@ -12,7 +12,7 @@ Professor: **Petros Barreto**.
 - Thales Vinícius ([@Tha-ls](https://github.com/Tha-ls))
 - Renato Silva ([@renatoclaudino20-mac](https://github.com/renatoclaudino20-mac))
 - Caio Oliveira ([@caiooliveirasalvador-byte](https://github.com/caiooliveirasalvador-byte))
-- Bruno Venicius
+- Bruno Venicius ([@brunovms](https://github.com/brunovms))
 - Edivaldo Junior ([@Eteweu01](https://github.com/Eteweu01))
 - Davyd Endhell ([@davydendhell](https://github.com/davydendhell))
 
