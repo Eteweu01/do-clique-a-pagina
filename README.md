@@ -8,7 +8,7 @@ Professor: **Petros Barreto**.
 
 ## Integrantes
 
-- Elton Bezerra
+- Elton Bezerra ([@Elton-bezerra-da-silva](https://github.com/Elton-bezerra-da-silva))
 - Thales Vinícius
 - Renato Silva ([@renatoclaudino20-mac](https://github.com/renatoclaudino20-mac))
 - Caio Oliveira ([@caiooliveirasalvador-byte](https://github.com/caiooliveirasalvador-byte))
