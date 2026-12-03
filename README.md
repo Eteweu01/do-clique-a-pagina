@@ -11,10 +11,10 @@ Professor: **Petros Barreto**.
 - Elton Bezerra
 - Thales Vinícius
 - Renato Silva
-- Caio Oliveira
+- Caio Oliveira ([@caiooliveirasalvador-byte](https://github.com/caiooliveirasalvador-byte))
 - Bruno Venicius
-- Edivaldo Junior
-- Davyd Endhell
+- Edivaldo Junior ([@Eteweu01](https://github.com/Eteweu01))
+- Davyd Endhell ([@davydendhell](https://github.com/davydendhell))
 
 ## O que é
 
