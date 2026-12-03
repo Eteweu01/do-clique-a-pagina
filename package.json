@@ -1,0 +1,11 @@
+{
+  "name": "do-clique-a-pagina",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "node -e \"const f=require('fs');f.copyFileSync('src/index.js','pages/_worker.js');f.copyFileSync('src/slides.js','pages/slides.js');f.copyFileSync('src/qr.js','pages/qr.js');f.copyFileSync('src/tema.js','pages/tema.js')\" && cd pages && wrangler pages deploy . --project-name do-clique-a-pagina --branch main --commit-dirty=true"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

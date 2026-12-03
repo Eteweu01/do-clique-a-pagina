@@ -1,0 +1,7 @@
+# Dependências e arquivos gerados
+node_modules/
+.wrangler/
+pages/
+
+# Cópia da apresentação salva com dados de rede de quem a gerou: não publicar
+exportar/
