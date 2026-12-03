@@ -10,7 +10,7 @@ Professor: **Petros Barreto**.
 
 - Elton Bezerra
 - Thales Vinícius
-- Renato Silva
+- Renato Silva ([@renatoclaudino20-mac](https://github.com/renatoclaudino20-mac))
 - Caio Oliveira ([@caiooliveirasalvador-byte](https://github.com/caiooliveirasalvador-byte))
 - Bruno Venicius
 - Edivaldo Junior ([@Eteweu01](https://github.com/Eteweu01))
